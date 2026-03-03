@@ -1,0 +1,22 @@
+# ── Python ────────────────────────────────────────────────────────
+__pycache__/
+**/__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+
+# ── Virtual environments ──────────────────────────────────────────
+.venv/
+venv/
+
+# ── Secrets ───────────────────────────────────────────────────────
+.env
+!.env.example
+
+# ── ML artefact (generated locally, not committed) ────────────────
+app/model.pkl
+
+# ── OS / IDE ────────────────────────────────────────────────────────
+.DS_Store
+.vscode/
+.idea/
